@@ -1,86 +1,87 @@
 export default function Home() {
-  const banks = [
+ const banks = [
   {
     name: "ВТБ",
     logo: "/banks/vtb.webp",
-    url: "#",
-  },
+    url: "https://www.vtb.ru/" ,
+
   {
     name: "Альфа-Банк",
     logo: "/banks/alfa.webp",
-    url: "#",
+    url: "https://alfabank.ru/everyday/debit-cards/",
   },
   {
     name: "Т-Банк",
     logo: "/banks/tbank.webp",
-    url: "#",
+    url: "https://www.tbank.ru/cards/",
   },
   {
     name: "ОТП Банк",
     logo: "/banks/otp.webp",
-    url: "#",
+    url: "https://www.otpbank.ru/retail/cards/",
   },
   {
     name: "ПСБ",
     logo: "/banks/psb.png",
-    url: "#",
+    url: "https://www.psbank.ru/Personal/Cards",
   },
   {
     name: "Ренессанс Банк",
     logo: "/banks/rensss.webp",
-    url: "#",
+    url: "https://rencredit.ru/cards/",
   },
   {
     name: "Ак Барс",
     logo: "/banks/akbars.webp",
-    url: "#",
+    url: "https://www.akbars.ru/individuals/cards/",
   },
   {
     name: "Банк Санкт-Петербург",
     logo: "/banks/spb.png",
-    url: "#",
+    url: "https://www.bspb.ru/retail/cards/",
   },
   {
     name: "МТС Банк",
     logo: "/banks/mts.png",
-    url: "#",
+    url: "https://www.mtsbank.ru/chastnim-licam/karti/",
   },
   {
     name: "Совкомбанк",
     logo: "/banks/sovkom.webp",
-    url: "#",
+    url: "https://sovcombank.ru/cards",
   },
   {
     name: "Ozon Банк",
     logo: "/banks/ozon.svg",
-    url: "#",
+    url: "https://finance.ozon.ru/",
   },
   {
     name: "Уралсиб",
     logo: "/banks/uralsi.svg",
-    url: "#",
+    url: "https://www.uralsib.ru/cards",
   },
   {
     name: "ФОРА-БАНК",
     logo: "/banks/fora.png",
-    url: "#",
+    url: "https://www.forabank.ru/cards/",
   },
   {
     name: "Россельхозбанк",
     logo: "/banks/rosss.svg",
-    url: "#",
+    url: "https://www.rshb.ru/natural/cards",
   },
   {
     name: "Рокетбанк",
     logo: "/banks/rocket.svg",
-    url: "#",
+    url: "https://rocketbank.ru/",
   },
   {
     name: "УБРиР",
     logo: "/banks/ubrr.svg",
-    url: "#",
+    url: "https://www.ubrr.ru/chastnym-licam/bankovskie-karty",
   },
 ];
+
 
   return (
     <main className="min-h-screen bg-slate-50">
@@ -165,11 +166,16 @@ export default function Home() {
       : "h-12"
   }`}
 />
+</div><div className="mt-5 text-center">
+  <p className="text-base font-semibold text-slate-800">
+    Дебетовые и кредитные карты
+  </p>
+
+  <p className="mt-1 text-sm text-slate-500">
+    Официальный сайт банка
+  </p>
 </div>
-
-
-
-              <a
+<a
                 href={bank.url}
                 className="mt-8 block rounded-xl bg-blue-600 py-3 text-center font-semibold text-white hover:bg-blue-700"
               >
