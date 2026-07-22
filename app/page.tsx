@@ -4,9 +4,10 @@ export default function Home() {
     name: "ВТБ",
     logo: "/banks/vtb.webp",
     url: "https://www.vtb.ru/" ,
-
+  },
   {
-    name: "Альфа-Банк",
+  
+      name: "Альфа-Банк",
     logo: "/banks/alfa.webp",
     url: "https://alfabank.ru/everyday/debit-cards/",
   },
